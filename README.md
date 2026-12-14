@@ -43,3 +43,8 @@ One HTML file a person can open by double-clicking. No repo and no host. A sente
 ```bash
 npx skills add HapisHanipudin/skills --skill 'deck*' -y
 ```
+
+## License
+
+[MIT](LICENSE).
+
